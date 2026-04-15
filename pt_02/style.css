@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box; /* QUAN TRỌNG */
+}
+
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+/* Product Card */
+.card {
+  width: 300px;
+
+  border: 2px solid #3498db;
+  border-radius: 8px;
+
+  padding: 20px;
+  margin: 50px auto;
+
+  background-color: #fff;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* Content */
+.card h2 {
+  margin-top: 0;
+}
+
+.card p {
+  color: #555;
+}
+
+.price {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
